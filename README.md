@@ -27,7 +27,6 @@
 ├── index.html            首页：读 index.json 渲染列表，支持关键词搜索 + 标签筛选
 ├── article.html          详情页：article.html?id=001，按 index.json 取对应 md 渲染
 ├── quiz.html             测验页：读 quiz.json 随机抽题、逐项解析，进度存 localStorage
-├── standalone.html       早期导出的单文件合集（内联第 1–3 期正文，双击即可离线打开）
 ├── index.json            文章索引：meta + items[]（issue / date / question / summary / tags / prev / next）
 ├── quiz.json             题库：12 道单选，每题带选项解析
 ├── articles/             每期正文，Markdown + YAML frontmatter
